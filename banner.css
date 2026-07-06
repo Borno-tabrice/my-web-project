@@ -1,0 +1,21 @@
+.banner{
+    display: flex;
+    background-color: lightblue;
+    padding: 20px;
+}
+.banner-content{
+    flex: 1;
+
+}
+.banner-image-container{
+    flex: 1;
+}
+.banner-content button{
+    background-color: lightgray;
+    padding: 5px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.banner-content button :hover{
+    background-color: rgba(240, 240, 255, 0.859);
+}
